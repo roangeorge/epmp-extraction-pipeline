@@ -25,10 +25,10 @@
 - **Interpretation**: Near 1 = specific structured content (signal), near 0 = collapsed to baseline (noise)
 - **Introduced**: Run 12
 
-### RSD (Representational Shift Distance) — CDM Analog
+### RSD (Representational Space Density) — CDM Analog
 - **Formula**: Cumulative activation mask with mu+sigma threshold across all 64 layers
 - **Properties**: Monotonically increasing (cumulative), cannot decrease
-- **Interpretation**: Accumulated representational distance traveled through layer-wise activation space
+- **Interpretation**: Cumulative fraction of (layer, dimension) units that have crossed the threshold, i.e. how densely the representational space has been occupied so far
 - **Present from**: Run 1 onward
 
 ### CAW (ContextCite Attribution Weight) — EL Analog
@@ -50,7 +50,7 @@
 
 ## CDM Formula
 
-- **Surface CDM**: Cumulative Dialogue Momentum — monotonically increasing when SNR >= 0.50
+- **Surface CDM**: Contextual Density Membrane — monotonically increasing when SNR >= 0.50
 - **CDM Increment**: When SNR >= 0.50, CDM increments by a scaled amount (IP exchanges: 0.12-0.18 scaled by SNR, ST exchanges: 0.02-0.10)
 - **Scrambled CDM (falsification)**: 3x sharp decrement when SNR < 0.50, 0.15 minimum floor drop — causes CDM to diverge from RSD
 

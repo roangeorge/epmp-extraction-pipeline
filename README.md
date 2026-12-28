@@ -4,9 +4,9 @@ Code, protocol files and Qwen3-32B run outputs for the external verification of 
 **Epistemic Provenance Mesh Protocol (EPMP)**.
 
 EPMP reads epistemic provenance from the surface of human-AI dialogue. A model observes a
-dialogue it took part in and scores every exchange on four surface indicators: signal-to-noise
-ratio (SNR), dialogic tension potential (DTP), epistemic leadership (EL) and the
-contextual density membrane (CDM). The scores are rendered as five standard outputs (T1-T5).
+dialogue it took part in and scores every exchange on four surface indicators: Signal-to-Noise
+Ratio (SNR), Dialogic Tension Potential (DTP), Epistemic Leadership (EL) and the
+Contextual Density Membrane (CDM). The scores are rendered as five standard outputs (T1-T5).
 
 This pipeline captures the computation underneath. It runs an open-weights LLM with PyTorch
 forward hooks on every transformer layer, on the attention modules and on the LM head during a live
@@ -162,6 +162,8 @@ When reporting, include the `session_manifest.json` of each session, the GPU use
 
 - EPMP on Zenodo: <https://zenodo.org/records/19197150>
 - EPMP on Zenodo: <https://zenodo.org/records/24324121>
+
+CDM was named Curated Data Membrane (fixed threshold) in the March 2026 Zenodo version; it is now the dynamic Contextual Density Membrane.
 
 ## Authors
 
