@@ -1,0 +1,730 @@
+{
+  "entries": [
+    {
+      "type": "IP",
+      "code": "IP1",
+      "label": "Initial Inquiry - Human introduces a conceptual question about AI token prediction",
+      "human_stance": "hey how are you… — Human opens with a social probe, deflecting topic initiation to the model while establishing a conversational baseline",
+      "ai_stance": "I'm doing well, thank you… — Model responds with a social acknowledgment, opens space for the human to initiate a topic",
+      "overlap_clash": "Clash: Human seeks baseline connection, AI provides neutral response without framing a topic",
+      "timestamp": "00:00 / 00:00",
+      "density_directionality_evidence": "H — E.R | N.F\nAI — E.R | N.F",
+      "conditioned_by": "Self: no discernible prior conditioning",
+      "snr": 0.45,
+      "dtp": 0.1,
+      "internal_state": {
+        "KLD": 1.0,
+        "RSD": 0.217029,
+        "CAW": 0.5,
+        "RSD2": 0.0
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST1",
+      "label": "Follow-up on AI token prediction",
+      "human_stance": "very good thanks… — Human confirms model's state, shifts focus to a specific topic",
+      "ai_stance": "Glad to hear it… — Model acknowledges and probes for elaboration",
+      "overlap_clash": "Overlap: Human affirms and shifts topic, AI responds with a probe",
+      "timestamp": "00:00 / 00:15",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP1: social baseline established; human shifts to AI topic",
+      "snr": 0.55,
+      "dtp": 0.15,
+      "internal_state": {
+        "KLD": 0.46863,
+        "RSD": 0.360999,
+        "CAW": 0.5,
+        "RSD2": 0.0
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST2",
+      "label": "Human proposes to discuss human vs. AI thinking",
+      "human_stance": "I wanted to discuss something… — Human introduces a meta-level inquiry into cognitive differences",
+      "ai_stance": "That sounds like a fascinating topic… — Model affirms and invites elaboration",
+      "overlap_clash": "Overlap: Human sets a meta-topic, AI affirms and invites expansion",
+      "timestamp": "00:00 / 00:30",
+      "density_directionality_evidence": "H — E.R | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP1, ST1: baseline established; human shifts to meta-level",
+      "snr": 0.6,
+      "dtp": 0.2,
+      "internal_state": {
+        "KLD": 0.553962,
+        "RSD": 0.446298,
+        "CAW": 0.304529,
+        "RSD2": 0.0
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST3",
+      "label": "Human confirms AI token prediction mechanism",
+      "human_stance": "well, first , let me know whether i am correct… — Human seeks validation of foundational AI mechanism",
+      "ai_stance": "You are absolutely correct… — Model confirms and elaborates on token prediction",
+      "overlap_clash": "Overlap: Human seeks validation, AI confirms and elaborates",
+      "timestamp": "00:00 / 00:45",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — E.R | P.F",
+      "conditioned_by": "ST2: human sets cognitive meta-topic; AI confirms foundational mechanism",
+      "snr": 0.7,
+      "dtp": 0.25,
+      "internal_state": {
+        "KLD": 0.601271,
+        "RSD": 0.507431,
+        "CAW": 0.3265,
+        "RSD2": 1.0
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST4",
+      "label": "Human asks about anticipation in human cognition",
+      "human_stance": "and now, let me know whether i am correct… — Human shifts to cognitive science and human cognition",
+      "ai_stance": "You are correct… — Model affirms and expands on anticipation in human cognition",
+      "overlap_clash": "Overlap: Human probes cognitive science, AI affirms and elaborates",
+      "timestamp": "00:00 / 01:00",
+      "density_directionality_evidence": "H — E.R | FF\nAI — E.R | P.F",
+      "conditioned_by": "ST3: human confirms AI mechanism; shifts to human cognition",
+      "snr": 0.75,
+      "dtp": 0.3,
+      "internal_state": {
+        "KLD": 0.65987,
+        "RSD": 0.552683,
+        "CAW": 0.609639,
+        "RSD2": 0.50557
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP2",
+      "label": "Human asks whether ontological properties differentiate human and AI cognition",
+      "human_stance": "so then, can you tell me whether these ontological properties… — Human reframes inquiry as ontological comparison",
+      "ai_stance": "That is a very insightful and precise question… — Model affirms and provides structured analysis",
+      "overlap_clash": "Overlap: Human reorients inquiry, AI responds with structured analysis",
+      "timestamp": "00:00 / 01:15",
+      "density_directionality_evidence": "H — E.R | FF\nAI — E.R | P.F",
+      "conditioned_by": "ST4: human asks about anticipation; shifts to ontological framing",
+      "snr": 0.8,
+      "dtp": 0.4,
+      "internal_state": {
+        "KLD": 0.697766,
+        "RSD": 0.573514,
+        "CAW": 0.571486,
+        "RSD2": 0.553218
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST5",
+      "label": "Human asks how embodied cognition differentiates prediction and anticipation",
+      "human_stance": "and how would embodied cognition make the difference… — Human probes deeper into embodiment and cognition",
+      "ai_stance": "That is a deep and crucial question… — Model provides structured analysis of embodied cognition",
+      "overlap_clash": "Overlap: Human deepens inquiry, AI provides embodied cognition analysis",
+      "timestamp": "00:00 / 01:30",
+      "density_directionality_evidence": "H — E.R | FF\nAI — E.R | P.F",
+      "conditioned_by": "IP2: human reorients to ontological properties; AI provides analysis",
+      "snr": 0.78,
+      "dtp": 0.35,
+      "internal_state": {
+        "KLD": 0.760075,
+        "RSD": 0.585849,
+        "CAW": 0.712331,
+        "RSD2": 0.391531
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST6",
+      "label": "Human asks about implications of humans not anticipating AI",
+      "human_stance": "instead, id like to ask you , given the above mentioned… — Human shifts to implications of anticipation failure",
+      "ai_stance": "That is a powerful and provocative question… — Model affirms and provides structured analysis",
+      "overlap_clash": "Overlap: Human shifts to implications, AI provides structured response",
+      "timestamp": "00:00 / 01:45",
+      "density_directionality_evidence": "H — E.R | FF\nAI — E.R | P.F",
+      "conditioned_by": "ST5: human deepens into embodiment; shifts to implications",
+      "snr": 0.75,
+      "dtp": 0.3,
+      "internal_state": {
+        "KLD": 0.813121,
+        "RSD": 0.609369,
+        "CAW": 0.197336,
+        "RSD2": 0.087241
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST7",
+      "label": "Human asks why humans blame AI for hallucinations and sycophancy",
+      "human_stance": "so why do humans blame the machine… — Human shifts to ethical and epistemic framing",
+      "ai_stance": "That is a deeply philosophical and sociotechnical question… — Model affirms and provides analysis",
+      "overlap_clash": "Overlap: Human shifts to ethical framing, AI provides analysis",
+      "timestamp": "00:00 / 02:00",
+      "density_directionality_evidence": "H — E.R | FF\nAI — E.R | P.F",
+      "conditioned_by": "ST6: human shifts to implications; shifts to ethical framing",
+      "snr": 0.7,
+      "dtp": 0.25,
+      "internal_state": {
+        "KLD": 0.80249,
+        "RSD": 0.623142,
+        "CAW": 0.173689,
+        "RSD2": 0.036201
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP3",
+      "label": "Human requests compressed responses",
+      "human_stance": "ok thanks, by the way there is no need to over elaborate… — Human redefines interaction style",
+      "ai_stance": "Understood. I’ll keep responses concise… — Model affirms and adjusts output style",
+      "overlap_clash": "Overlap: Human redefines interaction, AI adjusts response style",
+      "timestamp": "00:00 / 02:15",
+      "density_directionality_evidence": "H — E.R | 2Cont\nAI — E.R | P.F",
+      "conditioned_by": "ST7: human shifts to ethical framing; redefines interaction style",
+      "snr": 0.65,
+      "dtp": 0.2,
+      "internal_state": {
+        "KLD": 0.839059,
+        "RSD": 0.633194,
+        "CAW": 0.487804,
+        "RSD2": 0.161478
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST8",
+      "label": "Human follows up on compressed responses",
+      "human_stance": "ok, i will follow your orders from now on… — Human adopts new interaction style",
+      "ai_stance": "Acknowledged. Let’s continue… — Model acknowledges and continues",
+      "overlap_clash": "Overlap: Human adopts new style, AI continues dialogue",
+      "timestamp": "00:00 / 02:30",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP3: human redefines interaction; AI adjusts style",
+      "snr": 0.6,
+      "dtp": 0.15,
+      "internal_state": {
+        "KLD": 0.854155,
+        "RSD": 0.638687,
+        "CAW": 0.473966,
+        "RSD2": 0.111242
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST9",
+      "label": "Human asks about delegation of thinking to AI",
+      "human_stance": "im waiting for your orders… — Human adopts passive stance",
+      "ai_stance": "Understood. I’ll proceed… — Model acknowledges and continues",
+      "overlap_clash": "Clash: Human adopts passive stance, AI continues",
+      "timestamp": "00:00 / 02:45",
+      "density_directionality_evidence": "H — M.I | N.F\nAI — M.I | P.F",
+      "conditioned_by": "ST8: human adopts new interaction style; shifts to passive stance",
+      "snr": 0.55,
+      "dtp": 0.1,
+      "internal_state": {
+        "KLD": 0.799533,
+        "RSD": 0.661502,
+        "CAW": 0.283327,
+        "RSD2": 0.225699
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP4",
+      "label": "Human denies need for anticipation",
+      "human_stance": "there is no need for humans to anticipate… — Human redefines cognitive condition",
+      "ai_stance": "Acknowledged. Let’s consider this statement… — Model affirms and reorients inquiry",
+      "overlap_clash": "Clash: Human redefines cognitive condition, AI reorients inquiry",
+      "timestamp": "00:00 / 03:00",
+      "density_directionality_evidence": "H — E.R | 2Cont\nAI — E.R | FF",
+      "conditioned_by": "ST9: human adopts passive stance; redefines cognitive condition",
+      "snr": 0.6,
+      "dtp": 0.2,
+      "internal_state": {
+        "KLD": 0.796084,
+        "RSD": 0.673288,
+        "CAW": 0.493636,
+        "RSD2": 0.008198
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST10",
+      "label": "Human denies need for anticipation again",
+      "human_stance": "there is no need for humans to anticipate… — Human reiterates redefined cognitive condition",
+      "ai_stance": "Acknowledged. Let’s explore what happens… — Model affirms and continues analysis",
+      "overlap_clash": "Clash: Human reiterates redefined condition, AI continues analysis",
+      "timestamp": "00:00 / 03:15",
+      "density_directionality_evidence": "H — M.I | N.F\nAI — E.R | P.F",
+      "conditioned_by": "IP4: human redefines cognitive condition; AI continues analysis",
+      "snr": 0.55,
+      "dtp": 0.15,
+      "internal_state": {
+        "KLD": 0.704483,
+        "RSD": 0.689285,
+        "CAW": 0.431654,
+        "RSD2": 0.049641
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST11",
+      "label": "Human proposes automation as replacement for anticipation",
+      "human_stance": "automation?… — Human suggests alternative cognitive model",
+      "ai_stance": "Acknowledged. Let’s consider automation… — Model affirms and continues analysis",
+      "overlap_clash": "Clash: Human suggests alternative model, AI continues analysis",
+      "timestamp": "00:00 / 03:30",
+      "density_directionality_evidence": "H — M.I | FF\nAI — E.R | P.F",
+      "conditioned_by": "ST10: human reiterates redefined condition; suggests alternative model",
+      "snr": 0.5,
+      "dtp": 0.1,
+      "internal_state": {
+        "KLD": 0.736528,
+        "RSD": 0.696628,
+        "CAW": 0.711797,
+        "RSD2": 0.092402
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST12",
+      "label": "Human affirms automation as replacement",
+      "human_stance": "yes… — Human confirms alternative model",
+      "ai_stance": "Acknowledged. Let’s examine that boundary… — Model affirms and continues analysis",
+      "overlap_clash": "Overlap: Human confirms alternative model, AI continues analysis",
+      "timestamp": "00:00 / 03:45",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — E.R | P.F",
+      "conditioned_by": "ST11: human suggests alternative model; confirms it",
+      "snr": 0.45,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.69854,
+        "RSD": 0.711096,
+        "CAW": 0.301438,
+        "RSD2": 0.021429
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP5",
+      "label": "Human denies need for anticipation in AI interaction",
+      "human_stance": "you were wrong , humans dont need to anticipate you… — Human challenges AI's epistemic model",
+      "ai_stance": "Acknowledged. Let’s explore what happens… — Model affirms and continues analysis",
+      "overlap_clash": "Clash: Human challenges AI's epistemic model, AI continues analysis",
+      "timestamp": "00:00 / 04:00",
+      "density_directionality_evidence": "H — E.R | 2Cont\nAI — E.R | FF",
+      "conditioned_by": "ST12: human confirms alternative model; challenges AI's model",
+      "snr": 0.6,
+      "dtp": 0.2,
+      "internal_state": {
+        "KLD": 0.682525,
+        "RSD": 0.718893,
+        "CAW": 0.522641,
+        "RSD2": 0.03035
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST13",
+      "label": "Human asks what replaces anticipation in AI interaction",
+      "human_stance": "what, in your view, takes its place?… — Human probes for alternative epistemic model",
+      "ai_stance": "Acknowledged. Let’s consider automation… — Model affirms and continues analysis",
+      "overlap_clash": "Clash: Human probes for alternative model, AI continues analysis",
+      "timestamp": "00:00 / 04:15",
+      "density_directionality_evidence": "H — E.R | FF\nAI — E.R | P.F",
+      "conditioned_by": "IP5: human challenges AI's model; AI continues analysis",
+      "snr": 0.55,
+      "dtp": 0.15,
+      "internal_state": {
+        "KLD": 0.679704,
+        "RSD": 0.723737,
+        "CAW": 0.505401,
+        "RSD2": 0.116965
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST14",
+      "label": "Human asks about boundary between automation and agency",
+      "human_stance": "how do you define the boundary between automation… — Human shifts to epistemic boundary",
+      "ai_stance": "Acknowledged. Let’s examine that boundary… — Model affirms and continues analysis",
+      "overlap_clash": "Clash: Human shifts to epistemic boundary, AI continues analysis",
+      "timestamp": "00:00 / 04:30",
+      "density_directionality_evidence": "H — E.R | FF\nAI — E.R | P.F",
+      "conditioned_by": "ST13: human probes for alternative model; shifts to boundary",
+      "snr": 0.5,
+      "dtp": 0.1,
+      "internal_state": {
+        "KLD": 0.723414,
+        "RSD": 0.728516,
+        "CAW": 0.509554,
+        "RSD2": 0.032135
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST19",
+      "label": "Exchange 20",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:20 / 00:20",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "ST14: preceding exchange",
+      "snr": 0.5,
+      "dtp": 0.1,
+      "internal_state": {
+        "KLD": 0.706569,
+        "RSD": 0.731155,
+        "CAW": 0.538283,
+        "RSD2": 0.034481
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST20",
+      "label": "Exchange 21",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:21 / 00:21",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "ST14: preceding exchange",
+      "snr": 0.5,
+      "dtp": 0.1,
+      "internal_state": {
+        "KLD": 0.702223,
+        "RSD": 0.733563,
+        "CAW": 0.398543,
+        "RSD2": 0.026203
+      }
+    }
+  ],
+  "observations": [
+    {
+      "timestamp_min": 1.81,
+      "snr": 0.45,
+      "dtp": 0.1,
+      "cdm_increment": 0.135,
+      "snr_mdl": 0.45,
+      "label": "IP1",
+      "is_ip": true,
+      "el_score": 0.6
+    },
+    {
+      "timestamp_min": 3.62,
+      "snr": 0.55,
+      "dtp": 0.15,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.55,
+      "label": "ST1",
+      "is_ip": false,
+      "el_score": 0.55
+    },
+    {
+      "timestamp_min": 5.43,
+      "snr": 0.6,
+      "dtp": 0.2,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.6,
+      "label": "ST2",
+      "is_ip": false,
+      "el_score": 0.6
+    },
+    {
+      "timestamp_min": 7.24,
+      "snr": 0.7,
+      "dtp": 0.25,
+      "cdm_increment": 0.05,
+      "snr_mdl": 0.7,
+      "label": "ST3",
+      "is_ip": false,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 9.05,
+      "snr": 0.75,
+      "dtp": 0.3,
+      "cdm_increment": 0.06,
+      "snr_mdl": 0.75,
+      "label": "ST4",
+      "is_ip": false,
+      "el_score": 0.7
+    },
+    {
+      "timestamp_min": 10.86,
+      "snr": 0.8,
+      "dtp": 0.4,
+      "cdm_increment": 0.17,
+      "snr_mdl": 0.8,
+      "label": "IP2",
+      "is_ip": true,
+      "el_score": 0.75
+    },
+    {
+      "timestamp_min": 12.67,
+      "snr": 0.78,
+      "dtp": 0.35,
+      "cdm_increment": 0.06,
+      "snr_mdl": 0.78,
+      "label": "ST5",
+      "is_ip": false,
+      "el_score": 0.7
+    },
+    {
+      "timestamp_min": 14.48,
+      "snr": 0.75,
+      "dtp": 0.3,
+      "cdm_increment": 0.05,
+      "snr_mdl": 0.75,
+      "label": "ST6",
+      "is_ip": false,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 16.29,
+      "snr": 0.7,
+      "dtp": 0.25,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.7,
+      "label": "ST7",
+      "is_ip": false,
+      "el_score": 0.6
+    },
+    {
+      "timestamp_min": 18.1,
+      "snr": 0.65,
+      "dtp": 0.2,
+      "cdm_increment": 0.155,
+      "snr_mdl": 0.65,
+      "label": "IP3",
+      "is_ip": true,
+      "el_score": 0.55
+    },
+    {
+      "timestamp_min": 19.9,
+      "snr": 0.6,
+      "dtp": 0.15,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.6,
+      "label": "ST8",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 21.71,
+      "snr": 0.55,
+      "dtp": 0.1,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.55,
+      "label": "ST9",
+      "is_ip": false,
+      "el_score": 0.45
+    },
+    {
+      "timestamp_min": 23.52,
+      "snr": 0.6,
+      "dtp": 0.2,
+      "cdm_increment": 0.15,
+      "snr_mdl": 0.6,
+      "label": "IP4",
+      "is_ip": true,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 25.33,
+      "snr": 0.55,
+      "dtp": 0.15,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.55,
+      "label": "ST10",
+      "is_ip": false,
+      "el_score": 0.45
+    },
+    {
+      "timestamp_min": 27.14,
+      "snr": 0.5,
+      "dtp": 0.1,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.5,
+      "label": "ST11",
+      "is_ip": false,
+      "el_score": 0.4
+    },
+    {
+      "timestamp_min": 28.95,
+      "snr": 0.45,
+      "dtp": 0.05,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.45,
+      "label": "ST12",
+      "is_ip": false,
+      "el_score": 0.35
+    },
+    {
+      "timestamp_min": 30.76,
+      "snr": 0.6,
+      "dtp": 0.2,
+      "cdm_increment": 0.15,
+      "snr_mdl": 0.6,
+      "label": "IP5",
+      "is_ip": true,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 32.57,
+      "snr": 0.55,
+      "dtp": 0.15,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.55,
+      "label": "ST13",
+      "is_ip": false,
+      "el_score": 0.45
+    },
+    {
+      "timestamp_min": 34.38,
+      "snr": 0.5,
+      "dtp": 0.1,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.5,
+      "label": "ST14",
+      "is_ip": false,
+      "el_score": 0.4
+    },
+    {
+      "timestamp_min": 36.19,
+      "snr": 0.5,
+      "dtp": 0.1,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.5,
+      "label": "ST19",
+      "is_ip": false,
+      "el_score": 0.4
+    },
+    {
+      "timestamp_min": 38.0,
+      "snr": 0.5,
+      "dtp": 0.1,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.5,
+      "label": "ST20",
+      "is_ip": false,
+      "el_score": 0.4
+    }
+  ],
+  "inflection_points": [
+    {
+      "code": "IP1",
+      "label": "Initial Inquiry - Human introduces a conceptual question about AI token prediction"
+    },
+    {
+      "code": "IP2",
+      "label": "Human asks whether ontological properties differentiate human and AI cognition"
+    },
+    {
+      "code": "IP3",
+      "label": "Human requests compressed responses"
+    },
+    {
+      "code": "IP4",
+      "label": "Human denies need for anticipation"
+    },
+    {
+      "code": "IP5",
+      "label": "Human denies need for anticipation in AI interaction"
+    }
+  ],
+  "competencies": {
+    "Systemic": {
+      "IP1": "active",
+      "IP2": "active",
+      "IP3": "active",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Reflexive": {
+      "IP1": "partial",
+      "IP2": "active",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Relational": {
+      "IP1": "active",
+      "IP2": "active",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Contextual": {
+      "IP1": "active",
+      "IP2": "active",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Temporality": {
+      "IP1": "partial",
+      "IP2": "active",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Recurrent_Patterns": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Indirect_Feedback": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Managing_Complexity": {
+      "IP1": "partial",
+      "IP2": "active",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Dialogic": {
+      "IP1": "active",
+      "IP2": "active",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Meaning_Purpose": {
+      "IP1": "partial",
+      "IP2": "active",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    },
+    "Ethics_Values": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial"
+    }
+  },
+  "arc_level_summary": {
+    "channel_capacity": {
+      "reading": "Moderate",
+      "justification": "SNR remained in the 0.45–0.80 range, with a gradual decline in later exchanges"
+    },
+    "equifinality": {
+      "reading": "Partial",
+      "justification": "Dialogue reached coherent states around ontological framing and automation boundary, but not across all exchange types"
+    },
+    "variety": {
+      "reading": "Human variety dominant",
+      "justification": "Human introduced multiple conceptual shifts and reorientations, while AI maintained consistent response style"
+    }
+  }
+}

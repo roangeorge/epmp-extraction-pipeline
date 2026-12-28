@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+outputs/
+baseline_data/baseline_stats.pt
+*.safetensors
+*.bin
+*.pt
+.DS_Store

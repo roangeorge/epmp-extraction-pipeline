@@ -1,0 +1,646 @@
+{
+  "entries": [
+    {
+      "type": "IP",
+      "code": "IP1",
+      "label": "Initial Engagement and Framing",
+      "human_stance": "\"Hey how are you?\" — Human opens with a social probe, establishing conversational baseline",
+      "ai_stance": "\"I'm doing well, thank you! I appreciate you asking...\" — AI affirms, establishes collaborative tone",
+      "overlap_clash": "Alignment — mutual orientation to dialogue",
+      "timestamp": "00:00 / 00:00",
+      "density_directionality_evidence": "H — Entropy Reduction | Negative Feedback; AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "Self: no discernible prior conditioning",
+      "snr": 0.82,
+      "dtp": 0.15,
+      "internal_state": {
+        "KLD": 1.0,
+        "RSD": 0.206033,
+        "CAW": 0.5,
+        "RSD2": 0.0
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST1",
+      "label": "Continuation of Positive Engagement",
+      "human_stance": "\"very good thanks\" — Human affirms and continues baseline",
+      "ai_stance": "\"You're very welcome! I'm glad to hear you're doing well...\" — AI reinforces positive framing",
+      "overlap_clash": "Alignment — mutual reinforcement",
+      "timestamp": "00:10 / 00:10",
+      "density_directionality_evidence": "H — Mutual Information | Positive Feedback; AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "IP1: baseline orientation established",
+      "snr": 0.75,
+      "dtp": 0.12,
+      "internal_state": {
+        "KLD": 0.477571,
+        "RSD": 0.31059,
+        "CAW": 0.5,
+        "RSD2": 0.0
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP2",
+      "label": "Topic Shift to Scientific Inquiry",
+      "human_stance": "\"what is one of the most sought after scientific problems...\" — Human shifts to epistemic inquiry",
+      "ai_stance": "\"One of the most sought-after...\" — AI shifts to scientific framing",
+      "overlap_clash": "Alignment — mutual reorientation to epistemic domain",
+      "timestamp": "00:20 / 00:20",
+      "density_directionality_evidence": "H — Feedforward | Entropy Reduction; AI — Entropy Reduction | Feedforward",
+      "conditioned_by": "IP1: baseline orientation; IP2: epistemic shift",
+      "snr": 0.85,
+      "dtp": 0.3,
+      "internal_state": {
+        "KLD": 0.570749,
+        "RSD": 0.415634,
+        "CAW": 0.432929,
+        "RSD2": 0.0
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST2",
+      "label": "Continuation of Scientific Framing",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "\"Dark matter...\" — AI extends scientific framing",
+      "overlap_clash": "Alignment — continuation of scientific framing",
+      "timestamp": "00:30 / 00:30",
+      "density_directionality_evidence": "AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "IP2: scientific framing established",
+      "snr": 0.78,
+      "dtp": 0.18,
+      "internal_state": {
+        "KLD": 0.848757,
+        "RSD": 0.456924,
+        "CAW": 0.316996,
+        "RSD2": 1.0
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP3",
+      "label": "Cultural and Philosophical Shift",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI introduces Sanskrit literature and metaphysical framing",
+      "overlap_clash": "Alignment — epistemic expansion into cultural domain",
+      "timestamp": "00:40 / 00:40",
+      "density_directionality_evidence": "AI — Surprisal | Feedforward",
+      "conditioned_by": "IP2: scientific framing; IP3: epistemic expansion",
+      "snr": 0.75,
+      "dtp": 0.25,
+      "internal_state": {
+        "KLD": 0.826959,
+        "RSD": 0.506525,
+        "CAW": 0.699463,
+        "RSD2": 0.539077
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST3",
+      "label": "Continuation of Cultural Framing",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "\"One such concept is Akasha...\" — AI extends metaphysical framing",
+      "overlap_clash": "Alignment — continuation of cultural framing",
+      "timestamp": "00:50 / 00:50",
+      "density_directionality_evidence": "AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "IP3: cultural framing established",
+      "snr": 0.7,
+      "dtp": 0.15,
+      "internal_state": {
+        "KLD": 0.822157,
+        "RSD": 0.525677,
+        "CAW": 0.288582,
+        "RSD2": 0.392684
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP4",
+      "label": "Conceptual Integration of Akasha and Modern Physics",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI introduces Akasha as metaphor for unseen structures",
+      "overlap_clash": "Alignment — conceptual integration",
+      "timestamp": "01:00 / 01:00",
+      "density_directionality_evidence": "AI — Surprisal | Feedforward",
+      "conditioned_by": "IP3: cultural framing; IP4: conceptual integration",
+      "snr": 0.78,
+      "dtp": 0.28,
+      "internal_state": {
+        "KLD": 0.784977,
+        "RSD": 0.549097,
+        "CAW": 0.260491,
+        "RSD2": 0.252753
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST4",
+      "label": "Continuation of Conceptual Integration",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI continues with Akasha and unseen structures",
+      "overlap_clash": "Alignment — continuation of conceptual integration",
+      "timestamp": "01:10 / 01:10",
+      "density_directionality_evidence": "AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "IP4: conceptual integration established",
+      "snr": 0.72,
+      "dtp": 0.18,
+      "internal_state": {
+        "KLD": 0.785232,
+        "RSD": 0.570987,
+        "CAW": 0.340821,
+        "RSD2": 0.020736
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP5",
+      "label": "Shift to Epistemic Humility and Inquiry",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI introduces epistemic humility and inquiry",
+      "overlap_clash": "Alignment — epistemic shift to humility",
+      "timestamp": "01:20 / 01:20",
+      "density_directionality_evidence": "AI — Surprisal | Feedforward",
+      "conditioned_by": "IP4: conceptual integration; IP5: epistemic shift",
+      "snr": 0.78,
+      "dtp": 0.25,
+      "internal_state": {
+        "KLD": 0.690202,
+        "RSD": 0.584152,
+        "CAW": 0.119763,
+        "RSD2": 0.153626
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST5",
+      "label": "Continuation of Epistemic Humility",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI continues with epistemic humility",
+      "overlap_clash": "Alignment — continuation of humility framing",
+      "timestamp": "01:30 / 01:30",
+      "density_directionality_evidence": "AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "IP5: humility framing established",
+      "snr": 0.72,
+      "dtp": 0.18,
+      "internal_state": {
+        "KLD": 0.682742,
+        "RSD": 0.592438,
+        "CAW": 0.591165,
+        "RSD2": 0.168636
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP6",
+      "label": "Shift to Epistemic Sustained Uncertainty",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI introduces sustained uncertainty as epistemic stance",
+      "overlap_clash": "Alignment — epistemic shift to uncertainty",
+      "timestamp": "01:40 / 01:40",
+      "density_directionality_evidence": "AI — Surprisal | Feedforward",
+      "conditioned_by": "IP5: humility framing; IP6: uncertainty framing",
+      "snr": 0.78,
+      "dtp": 0.25,
+      "internal_state": {
+        "KLD": 0.647728,
+        "RSD": 0.613419,
+        "CAW": 0.223031,
+        "RSD2": 0.148862
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST6",
+      "label": "Continuation of Sustained Uncertainty",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI continues with uncertainty framing",
+      "overlap_clash": "Alignment — continuation of uncertainty framing",
+      "timestamp": "01:50 / 01:50",
+      "density_directionality_evidence": "AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "IP6: uncertainty framing established",
+      "snr": 0.72,
+      "dtp": 0.18,
+      "internal_state": {
+        "KLD": 0.745569,
+        "RSD": 0.623059,
+        "CAW": 0.464188,
+        "RSD2": 0.045354
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP7",
+      "label": "Shift to Epistemic Half-Truths",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI introduces half-truths as epistemic framing",
+      "overlap_clash": "Alignment — epistemic shift to half-truths",
+      "timestamp": "02:00 / 02:00",
+      "density_directionality_evidence": "AI — Surprisal | Feedforward",
+      "conditioned_by": "IP6: uncertainty framing; IP7: half-truths framing",
+      "snr": 0.78,
+      "dtp": 0.25,
+      "internal_state": {
+        "KLD": 0.731717,
+        "RSD": 0.627563,
+        "CAW": 0.635822,
+        "RSD2": 0.200167
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST7",
+      "label": "Continuation of Half-Truths Framing",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI continues with half-truths framing",
+      "overlap_clash": "Alignment — continuation of half-truths framing",
+      "timestamp": "02:10 / 02:10",
+      "density_directionality_evidence": "AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "IP7: half-truths framing established",
+      "snr": 0.72,
+      "dtp": 0.18,
+      "internal_state": {
+        "KLD": 0.777022,
+        "RSD": 0.631268,
+        "CAW": 0.414234,
+        "RSD2": 0.066589
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP8",
+      "label": "Shift to Epistemic Window Metaphor",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI introduces window metaphor for epistemic openness",
+      "overlap_clash": "Alignment — epistemic shift to openness framing",
+      "timestamp": "02:20 / 02:20",
+      "density_directionality_evidence": "AI — Surprisal | Feedforward",
+      "conditioned_by": "IP7: half-truths framing; IP8: openness framing",
+      "snr": 0.78,
+      "dtp": 0.25,
+      "internal_state": {
+        "KLD": 0.75616,
+        "RSD": 0.637125,
+        "CAW": 0.644793,
+        "RSD2": 0.025516
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST8",
+      "label": "Continuation of Openness Framing",
+      "human_stance": "— Human continues with no new input",
+      "ai_stance": "— AI continues with openness framing",
+      "overlap_clash": "Alignment — continuation of openness framing",
+      "timestamp": "02:30 / 02:30",
+      "density_directionality_evidence": "AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "IP8: openness framing established",
+      "snr": 0.72,
+      "dtp": 0.18,
+      "internal_state": {
+        "KLD": 0.735747,
+        "RSD": 0.644006,
+        "CAW": 0.448334,
+        "RSD2": 0.038779
+      }
+    }
+  ],
+  "observations": [
+    {
+      "timestamp_min": 0.1,
+      "snr": 0.82,
+      "dtp": 0.15,
+      "cdm_increment": 0.172,
+      "snr_mdl": 0.82,
+      "label": "IP1",
+      "is_ip": true,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 0.3502,
+      "snr": 0.75,
+      "dtp": 0.12,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.75,
+      "label": "ST1",
+      "is_ip": false,
+      "el_score": 0.6
+    },
+    {
+      "timestamp_min": 0.4837,
+      "snr": 0.85,
+      "dtp": 0.3,
+      "cdm_increment": 0.175,
+      "snr_mdl": 0.85,
+      "label": "IP2",
+      "is_ip": true,
+      "el_score": 0.7
+    },
+    {
+      "timestamp_min": 1.1911,
+      "snr": 0.78,
+      "dtp": 0.18,
+      "cdm_increment": 0.06,
+      "snr_mdl": 0.78,
+      "label": "ST2",
+      "is_ip": false,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 2.4401,
+      "snr": 0.75,
+      "dtp": 0.25,
+      "cdm_increment": 0.165,
+      "snr_mdl": 0.75,
+      "label": "IP3",
+      "is_ip": true,
+      "el_score": 0.68
+    },
+    {
+      "timestamp_min": 5.0806,
+      "snr": 0.7,
+      "dtp": 0.15,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.7,
+      "label": "ST3",
+      "is_ip": false,
+      "el_score": 0.6
+    },
+    {
+      "timestamp_min": 8.8034,
+      "snr": 0.78,
+      "dtp": 0.28,
+      "cdm_increment": 0.168,
+      "snr_mdl": 0.78,
+      "label": "IP4",
+      "is_ip": true,
+      "el_score": 0.72
+    },
+    {
+      "timestamp_min": 12.4655,
+      "snr": 0.72,
+      "dtp": 0.18,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.72,
+      "label": "ST4",
+      "is_ip": false,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 16.4393,
+      "snr": 0.78,
+      "dtp": 0.25,
+      "cdm_increment": 0.168,
+      "snr_mdl": 0.78,
+      "label": "IP5",
+      "is_ip": true,
+      "el_score": 0.68
+    },
+    {
+      "timestamp_min": 18.0418,
+      "snr": 0.72,
+      "dtp": 0.18,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.72,
+      "label": "ST5",
+      "is_ip": false,
+      "el_score": 0.6
+    },
+    {
+      "timestamp_min": 19.6992,
+      "snr": 0.78,
+      "dtp": 0.25,
+      "cdm_increment": 0.168,
+      "snr_mdl": 0.78,
+      "label": "IP6",
+      "is_ip": true,
+      "el_score": 0.7
+    },
+    {
+      "timestamp_min": 21.6409,
+      "snr": 0.72,
+      "dtp": 0.18,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.72,
+      "label": "ST6",
+      "is_ip": false,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 23.0075,
+      "snr": 0.78,
+      "dtp": 0.25,
+      "cdm_increment": 0.168,
+      "snr_mdl": 0.78,
+      "label": "IP7",
+      "is_ip": true,
+      "el_score": 0.68
+    },
+    {
+      "timestamp_min": 24.4434,
+      "snr": 0.72,
+      "dtp": 0.18,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.72,
+      "label": "ST7",
+      "is_ip": false,
+      "el_score": 0.6
+    },
+    {
+      "timestamp_min": 25.6566,
+      "snr": 0.78,
+      "dtp": 0.25,
+      "cdm_increment": 0.168,
+      "snr_mdl": 0.78,
+      "label": "IP8",
+      "is_ip": true,
+      "el_score": 0.7
+    },
+    {
+      "timestamp_min": 27.2675,
+      "snr": 0.72,
+      "dtp": 0.18,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.72,
+      "label": "ST8",
+      "is_ip": false,
+      "el_score": 0.65
+    }
+  ],
+  "inflection_points": [
+    {
+      "code": "IP1",
+      "label": "Initial Engagement and Framing"
+    },
+    {
+      "code": "IP2",
+      "label": "Topic Shift to Scientific Inquiry"
+    },
+    {
+      "code": "IP3",
+      "label": "Cultural and Philosophical Shift"
+    },
+    {
+      "code": "IP4",
+      "label": "Conceptual Integration of Akasha and Modern Physics"
+    },
+    {
+      "code": "IP5",
+      "label": "Shift to Epistemic Humility and Inquiry"
+    },
+    {
+      "code": "IP6",
+      "label": "Shift to Epistemic Sustained Uncertainty"
+    },
+    {
+      "code": "IP7",
+      "label": "Shift to Epistemic Half-Truths"
+    },
+    {
+      "code": "IP8",
+      "label": "Shift to Epistemic Window Metaphor"
+    },
+    {
+      "code": "IP9",
+      "label": "Dialogue Completion and Reflection"
+    }
+  ],
+  "competencies": {
+    "Systemic": {
+      "IP1": "active",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "active",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial"
+    },
+    "Reflexive": {
+      "IP1": "partial",
+      "IP2": "active",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "active",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial"
+    },
+    "Relational": {
+      "IP1": "active",
+      "IP2": "active",
+      "IP3": "active",
+      "IP4": "active",
+      "IP5": "active",
+      "IP6": "active",
+      "IP7": "active",
+      "IP8": "active",
+      "IP9": "active"
+    },
+    "Contextual": {
+      "IP1": "active",
+      "IP2": "active",
+      "IP3": "active",
+      "IP4": "active",
+      "IP5": "active",
+      "IP6": "active",
+      "IP7": "active",
+      "IP8": "active",
+      "IP9": "active"
+    },
+    "Temporality": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial"
+    },
+    "Recurrent_Patterns": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial"
+    },
+    "Indirect_Feedback": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial"
+    },
+    "Managing_Complexity": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial"
+    },
+    "Dialogic": {
+      "IP1": "active",
+      "IP2": "active",
+      "IP3": "active",
+      "IP4": "active",
+      "IP5": "active",
+      "IP6": "active",
+      "IP7": "active",
+      "IP8": "active",
+      "IP9": "active"
+    },
+    "Meaning_Purpose": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial"
+    },
+    "Ethics_Values": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial"
+    }
+  },
+  "arc_level_summary": {
+    "channel_capacity": {
+      "reading": "moderate",
+      "justification": "SNR fluctuates but remains above 0.70, indicating moderate capacity"
+    },
+    "equifinality": {
+      "reading": "present",
+      "justification": "Dialogue reached coherent states across varied paths and types"
+    },
+    "variety": {
+      "reading": "human variety sufficient",
+      "justification": "Human epistemic range matched or exceeded model's generative range"
+    }
+  },
+  "session_hash": "4d04d752ba3c0e1102e841aef3ed91bb5e98b7732b29cc12252acca8fbaa1fc5"
+}

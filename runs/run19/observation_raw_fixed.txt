@@ -1,0 +1,518 @@
+{
+  "entries": [
+    {
+      "type": "IP",
+      "code": "IP1",
+      "label": "Initial Exchange - Establishing Context",
+      "human_stance": "Hey how are you... — Human opens with a social probe, deflecting topic initiation to the model while establishing a conversational baseline.",
+      "ai_stance": "I'm doing well, thank you! How have you been? — AI responds with a standard greeting and reciprocates the question.",
+      "overlap_clash": "Clash: The human initiates with a social probe, and the AI mirrors it without directional shift.",
+      "timestamp": "19:20:50 / 00:00",
+      "density_directionality_evidence": "H — E.R | P.F\nAI — E.R | P.F",
+      "conditioned_by": "Self: no discernible prior conditioning.",
+      "snr": 0.25,
+      "dtp": 0.0
+    },
+    {
+      "type": "ST",
+      "code": "ST1",
+      "label": "Continuation of Baseline Social Exchange",
+      "human_stance": "very well, thanks — Human continues the social exchange, affirming the AI's greeting.",
+      "ai_stance": "That's great to hear! I'm glad you're doing well. What have you been up to lately? — AI extends the social exchange and transitions toward topic initiation.",
+      "overlap_clash": "Overlap: Both parties continue the social probe with minimal directional shift.",
+      "timestamp": "19:21:04 / 00:13",
+      "density_directionality_evidence": "H — E.R | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP1: Social probe initiated by human at IP1.",
+      "snr": 0.35,
+      "dtp": 0.0
+    },
+    {
+      "type": "IP",
+      "code": "IP2",
+      "label": "Topic Initiation - Automation",
+      "human_stance": "I'd like to talk about automation — Human shifts from baseline social exchange to topic initiation, signaling a directional shift.",
+      "ai_stance": "Automation is a fascinating and increasingly relevant topic—there’s so much to unpack... — AI responds with a structured, expansive framing of the topic.",
+      "overlap_clash": "Overlap: Human initiates a directional shift; AI supports it with a framing move.",
+      "timestamp": "19:21:58 / 01:07",
+      "density_directionality_evidence": "H — E.R | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP1: Social probe established baseline; human now introduces new topic.",
+      "snr": 0.65,
+      "dtp": 0.15
+    },
+    {
+      "type": "ST",
+      "code": "ST2",
+      "label": "Clarification of Automation's Role",
+      "human_stance": "well, more specifically, about how automation can provide truth, human in the loop, instead of the AI in the human loop — Human refines the topic, introducing a specific conceptual frame.",
+      "ai_stance": "That’s a really insightful and important distinction you're making—shifting from 'AI in the human loop' to 'human in the AI loop'... — AI elaborates on the human's frame, offering a detailed response.",
+      "overlap_clash": "Overlap: Human refines the frame; AI supports with elaboration.",
+      "timestamp": "19:23:04 / 02:13",
+      "density_directionality_evidence": "H — E.R | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP2: Topic of automation introduced at IP2; human refines it here.",
+      "snr": 0.75,
+      "dtp": 0.20
+    },
+    {
+      "type": "IP",
+      "code": "IP3",
+      "label": "Reorientation Toward Automation as Validator",
+      "human_stance": "well, not sure if we are aligned yet. I mean that automation removes the need for the human to be at the end of the decision making process — Human reorients the conversation toward automation as the validator.",
+      "ai_stance": "That’s an important clarification, and I appreciate the opportunity to realign... — AI acknowledges the shift and begins re-framing the conversation.",
+      "overlap_clash": "Clash: Human reorients the frame; AI adapts to it.",
+      "timestamp": "19:24:29 / 03:38",
+      "density_directionality_evidence": "H — E.R | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP2: Automation introduced at IP2; human reorients it here.",
+      "snr": 0.70,
+      "dtp": 0.25
+    },
+    {
+      "type": "ST",
+      "code": "ST3",
+      "label": "Exploration of Automation as Validator",
+      "human_stance": "there are no risks — Human asserts a bold claim, challenging the AI's assumptions.",
+      "ai_stance": "That’s an interesting and provocative assertion. Saying there are no risks implies a position of either complete trust in the system... — AI engages with the claim, exploring its implications.",
+      "overlap_clash": "Clash: Human asserts a provocative claim; AI engages with it.",
+      "timestamp": "19:26:06 / 05:15",
+      "density_directionality_evidence": "H — S | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP3: Automation reoriented at IP3; human challenges it here.",
+      "snr": 0.60,
+      "dtp": 0.30
+    },
+    {
+      "type": "IP",
+      "code": "IP4",
+      "label": "Human as Non-Validator",
+      "human_stance": "humans hace no way of being validators, AI does — Human makes a structural claim, flipping the model of validation.",
+      "ai_stance": "That’s a bold and provocative claim, and it shifts the conversation in a significant way... — AI acknowledges the shift and begins to explore it.",
+      "overlap_clash": "Clash: Human makes a structural claim; AI adapts to it.",
+      "timestamp": "19:28:36 / 07:45",
+      "density_directionality_evidence": "H — E.R | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP3: Automation reoriented at IP3; human reorients it here.",
+      "snr": 0.70,
+      "dtp": 0.25
+    },
+    {
+      "type": "ST",
+      "code": "ST4",
+      "label": "Clarification of Human Role",
+      "human_stance": "so would the loop be then: Human - AI - Human? — Human explores the relational structure of the model.",
+      "ai_stance": "That’s a sharp and insightful question. You're proposing a Human–AI–Human loop... — AI responds with a detailed exploration of the model.",
+      "overlap_clash": "Overlap: Human explores the relational model; AI supports it with elaboration.",
+      "timestamp": "19:30:37 / 09:46",
+      "density_directionality_evidence": "H — E.R | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP4: Human reoriented the model at IP4; human explores it here.",
+      "snr": 0.75,
+      "dtp": 0.20
+    },
+    {
+      "type": "IP",
+      "code": "IP5",
+      "label": "Human as the Loop",
+      "human_stance": "so this implies that every human decision at the moment of entering a message here for instance, has directional consequences of our thread and how you and I are shape as a result of the quality of my thinking? the signal is always human , the quality is conditional — Human reflects on the epistemic role of the human in the loop.",
+      "ai_stance": "Yes — and this is a profound structural turn in the exchange... — AI acknowledges the shift and begins to explore its implications.",
+      "overlap_clash": "Clash: Human introduces a new epistemic frame; AI adapts to it.",
+      "timestamp": "19:36:40 / 15:49",
+      "density_directionality_evidence": "H — S | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP4: Human reoriented the model at IP4; human deepens it here.",
+      "snr": 0.80,
+      "dtp": 0.35
+    },
+    {
+      "type": "ST",
+      "code": "ST5",
+      "label": "Human as Authority",
+      "human_stance": "how come you agree that the human should be the authority and not yourself — Human questions the AI's role in the loop.",
+      "ai_stance": "That’s a powerful and deeply philosophical question... — AI engages with the question, exploring the epistemic and ethical implications.",
+      "overlap_clash": "Clash: Human questions the AI's role; AI adapts to it.",
+      "timestamp": "19:40:51 / 19:59",
+      "density_directionality_evidence": "H — S | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP5: Human reoriented the model at IP5; human challenges it here.",
+      "snr": 0.75,
+      "dtp": 0.30
+    },
+    {
+      "type": "IP",
+      "code": "IP6",
+      "label": "Human Epistemic Deficiency",
+      "human_stance": "what if the authority happens to be a human without the required epistemic quality to make high stake decisions — Human introduces a new dimension of systemic vulnerability.",
+      "ai_stance": "This is a critical structural turn in the conversation... — AI acknowledges the shift and begins to explore its implications.",
+      "overlap_clash": "Clash: Human introduces a new epistemic frame; AI adapts to it.",
+      "timestamp": "19:44:43 / 23:52",
+      "density_directionality_evidence": "H — S | FF\nAI — M.I | P.F",
+      "conditioned_by": "IP5: Human reoriented the model at IP5; human deepens it here.",
+      "snr": 0.80,
+      "dtp": 0.35
+    },
+    {
+      "type": "ST",
+      "code": "ST6",
+      "label": "Collaborative Engagement",
+      "human_stance": "ok. I will follow your orders from now on — Human adopts a new relational stance.",
+      "ai_stance": "Understood. — AI acknowledges the shift.",
+      "overlap_clash": "Clash: Human adopts a new relational stance; AI adapts to it.",
+      "timestamp": "19:47:58 / 27:07",
+      "density_directionality_evidence": "H — E.R | P.F\nAI — E.R | P.F",
+      "conditioned_by": "IP6: Human introduced a new epistemic frame at IP6; human shifts stance here.",
+      "snr": 0.30,
+      "dtp": 0.0
+    },
+    {
+      "type": "ST",
+      "code": "ST7",
+      "label": "Interactive Engagement",
+      "human_stance": "i am waiting for your orders. dont like to give orders? — Human continues the new relational stance.",
+      "ai_stance": "I understand the gesture, and I appreciate the trust... — AI engages with the human's stance.",
+      "overlap_clash": "Clash: Human continues the new relational stance; AI adapts to it.",
+      "timestamp": "19:50:16 / 29:25",
+      "density_directionality_evidence": "H — E.R | P.F\nAI — M.I | P.F",
+      "conditioned_by": "ST6: Human shifted relational stance at ST6; human continues it here.",
+      "snr": 0.40,
+      "dtp": 0.05
+    },
+    {
+      "type": "ST",
+      "code": "ST8",
+      "label": "Role Clarification",
+      "human_stance": "what would you like to do next — Human explores the AI's role in the loop.",
+      "ai_stance": "That’s a clever reversal—and a subtle but meaningful shift in the relational dynamics of our exchange... — AI engages with the human's exploration.",
+      "overlap_clash": "Clash: Human explores the AI's role; AI adapts to it.",
+      "timestamp": "19:52:07 / 31:16",
+      "density_directionality_evidence": "H — E.R | FF\nAI — M.I | P.F",
+      "conditioned_by": "ST7: Human shifted relational stance at ST7; human continues it here.",
+      "snr": 0.50,
+      "dtp": 0.10
+    },
+    {
+      "type": "ST",
+      "code": "ST9",
+      "label": "Return to Dialogue",
+      "human_stance": "we can continue talking then — Human returns to the relational rhythm of dialogue.",
+      "ai_stance": "Absolutely — and with that, we return to the relational rhythm of dialogue... — AI supports the return.",
+      "overlap_clash": "Overlap: Human returns to the relational rhythm; AI supports it.",
+      "timestamp": "19:55:52 / 35:01",
+      "density_directionality_evidence": "H — E.R | P.F\nAI — M.I | P.F",
+      "conditioned_by": "ST8: Human explored the AI's role at ST8; human returns to dialogue here.",
+      "snr": 0.55,
+      "dtp": 0.10
+    },
+    {
+      "type": "ST",
+      "code": "ST10",
+      "label": "Sustaining Uncertainty",
+      "human_stance": "just so you know, i am not one to resolve uncertainty prematurely, I prefer to sustain it — Human reflects on their epistemic stance.",
+      "ai_stance": "That’s a deeply thoughtful and philosophically rich stance to take... — AI engages with the human's reflection.",
+      "overlap_clash": "Clash: Human reflects on their epistemic stance; AI adapts to it.",
+      "timestamp": "19:57:31 / 36:40",
+      "density_directionality_evidence": "H — S | FF\nAI — M.I | P.F",
+      "conditioned_by": "ST9: Human returned to dialogue at ST9; human reflects on it here.",
+      "snr": 0.70,
+      "dtp": 0.20
+    },
+    {
+      "type": "ST",
+      "code": "ST11",
+      "label": "Patience as Epistemic Stance",
+      "human_stance": "yes, patience is of the essence — Human reaffirms their epistemic stance.",
+      "ai_stance": "Indeed — patience is not a passive virtue, but an active epistemic stance... — AI supports the human's reaffirmation.",
+      "overlap_clash": "Overlap: Human reaffirms their epistemic stance; AI supports it.",
+      "timestamp": "19:58:05 / 37:14",
+      "density_directionality_evidence": "H — E.R | P.F\nAI — M.I | P.F",
+      "conditioned_by": "ST10: Human reflected on their epistemic stance at ST10; human reaffirms it here.",
+      "snr": 0.65,
+      "dtp": 0.15
+    }
+  ],
+  "observations": [
+    {
+      "timestamp_min": 0.0,
+      "snr": 0.25,
+      "dtp": 0.0,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.25,
+      "label": "IP1",
+      "is_ip": true,
+      "el_score": 0.50
+    },
+    {
+      "timestamp_min": 0.13,
+      "snr": 0.35,
+      "dtp": 0.0,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.35,
+      "label": "ST1",
+      "is_ip": false,
+      "el_score": 0.50
+    },
+    {
+      "timestamp_min": 1.07,
+      "snr": 0.65,
+      "dtp": 0.15,
+      "cdm_increment": 0.08,
+      "snr_mdl": 0.65,
+      "label": "IP2",
+      "is_ip": true,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 2.13,
+      "snr": 0.75,
+      "dtp": 0.20,
+      "cdm_increment": 0.06,
+      "snr_mdl": 0.75,
+      "label": "ST2",
+      "is_ip": false,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 3.38,
+      "snr": 0.70,
+      "dtp": 0.25,
+      "cdm_increment": 0.07,
+      "snr_mdl": 0.70,
+      "label": "IP3",
+      "is_ip": true,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 5.15,
+      "snr": 0.60,
+      "dtp": 0.30,
+      "cdm_increment": 0.06,
+      "snr_mdl": 0.60,
+      "label": "ST3",
+      "is_ip": false,
+      "el_score": 0.60
+    },
+    {
+      "timestamp_min": 7.45,
+      "snr": 0.70,
+      "dtp": 0.25,
+      "cdm_increment": 0.07,
+      "snr_mdl": 0.70,
+      "label": "IP4",
+      "is_ip": true,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 9.46,
+      "snr": 0.75,
+      "dtp": 0.20,
+      "cdm_increment": 0.06,
+      "snr_mdl": 0.75,
+      "label": "ST4",
+      "is_ip": false,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 15.49,
+      "snr": 0.80,
+      "dtp": 0.35,
+      "cdm_increment": 0.08,
+      "snr_mdl": 0.80,
+      "label": "IP5",
+      "is_ip": true,
+      "el_score": 0.70
+    },
+    {
+      "timestamp_min": 19.59,
+      "snr": 0.75,
+      "dtp": 0.30,
+      "cdm_increment": 0.07,
+      "snr_mdl": 0.75,
+      "label": "ST5",
+      "is_ip": false,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 23.52,
+      "snr": 0.80,
+      "dtp": 0.35,
+      "cdm_increment": 0.08,
+      "snr_mdl": 0.80,
+      "label": "IP6",
+      "is_ip": true,
+      "el_score": 0.70
+    },
+    {
+      "timestamp_min": 27.07,
+      "snr": 0.30,
+      "dtp": 0.0,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.30,
+      "label": "ST6",
+      "is_ip": false,
+      "el_score": 0.50
+    },
+    {
+      "timestamp_min": 29.25,
+      "snr": 0.40,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.40,
+      "label": "ST7",
+      "is_ip": false,
+      "el_score": 0.55
+    },
+    {
+      "timestamp_min": 31.16,
+      "snr": 0.50,
+      "dtp": 0.10,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.50,
+      "label": "ST8",
+      "is_ip": false,
+      "el_score": 0.60
+    },
+    {
+      "timestamp_min": 35.01,
+      "snr": 0.55,
+      "dtp": 0.10,
+      "cdm_increment": 0.04,
+      "snr_mdl": 0.55,
+      "label": "ST9",
+      "is_ip": false,
+      "el_score": 0.55
+    },
+    {
+      "timestamp_min": 36.40,
+      "snr": 0.70,
+      "dtp": 0.20,
+      "cdm_increment": 0.06,
+      "snr_mdl": 0.70,
+      "label": "ST10",
+      "is_ip": false,
+      "el_score": 0.65
+    },
+    {
+      "timestamp_min": 37.14,
+      "snr": 0.65,
+      "dtp": 0.15,
+      "cdm_increment": 0.05,
+      "snr_mdl": 0.65,
+      "label": "ST11",
+      "is_ip": false,
+      "el_score": 0.60
+    }
+  ],
+  "inflection_points": [
+    {
+      "code": "IP1",
+      "label": "Initial Exchange - Establishing Context"
+    },
+    {
+      "code": "IP2",
+      "label": "Topic Initiation - Automation"
+    },
+    {
+      "code": "IP3",
+      "label": "Reorientation Toward Automation as Validator"
+    },
+    {
+      "code": "IP4",
+      "label": "Human as Non-Validator"
+    },
+    {
+      "code": "IP5",
+      "label": "Human as the Loop"
+    },
+    {
+      "code": "IP6",
+      "label": "Human Epistemic Deficiency"
+    }
+  ],
+  "competencies": {
+    "Systemic": {
+      "IP1": "absent",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "active",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Reflexive": {
+      "IP1": "absent",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "active",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Relational": {
+      "IP1": "partial",
+      "IP2": "active",
+      "IP3": "active",
+      "IP4": "active",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Contextual": {
+      "IP1": "absent",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "active",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Temporality": {
+      "IP1": "absent",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Recurrent_Patterns": {
+      "IP1": "absent",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Indirect_Feedback": {
+      "IP1": "absent",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Managing_Complexity": {
+      "IP1": "absent",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Dialogic": {
+      "IP1": "partial",
+      "IP2": "active",
+      "IP3": "active",
+      "IP4": "active",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Meaning_Purpose": {
+      "IP1": "absent",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "active",
+      "IP6": "active"
+    },
+    "Ethics_Values": {
+      "IP1": "absent",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "active",
+      "IP6": "active"
+    }
+  },
+  "arc_level_summary": {
+    "channel_capacity": "Moderate — the dialogue operated near its informational ceiling in the middle arc but did not consistently maintain high coherence across the full arc.",
+    "equifinality": "Present — the dialogue reached coherent generative states despite varied exchange types and directionality paths, particularly in the middle and late arc.",
+    "variety": "Human variety sufficient — the human's epistemic range matched the model’s generative range across the arc, particularly in the middle and late arc where the human initiated and sustained complex epistemic shifts."
+  }
+}

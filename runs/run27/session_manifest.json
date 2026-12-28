@@ -1,0 +1,48 @@
+{
+  "session_hash": "8958d28408a3d086640fa4bdb278f5b5736f19636dc249c0dd427a6f648443ed",
+  "timestamp": "2026-11-11T20:44:35.716967+00:00",
+  "model": "Qwen/Qwen3-32B",
+  "exchange_count": 12,
+  "files": [
+    {
+      "file": "raw_scalars.csv",
+      "sha256": "db8fde541ebcff7aaeaa91cb4f7e989eb7eb1b400f14e7c87cbfd745db073382"
+    },
+    {
+      "file": "correspondence_table_1.csv",
+      "sha256": "8d1e33972d5913b45b03b8566154d7b9ad0fd860150b897ccf24a8bc461d7ea5"
+    },
+    {
+      "file": "correspondence_table_2.csv",
+      "sha256": "cb98c96269a4c61a41f9e1b08977bab1ff1866c7b2d033b95ada0f771a8fda31"
+    },
+    {
+      "file": "observation.json",
+      "sha256": "5b2e6447cf967e9eb3034b361ea6771e7a8026896b1dce7d09babcd7d19bff71"
+    },
+    {
+      "file": "transcript.md",
+      "sha256": "8b89d9946b85891ca46152e1d84fc4d1d3776ac12683371e76128306b5474978"
+    },
+    {
+      "file": "internal_state_trajectories.png",
+      "sha256": "0deb795a89a87501d89041b1d49acdde12f2b30667d4366fdf9d3046001a0c4f"
+    },
+    {
+      "file": "correspondence_cdm_rsd.csv",
+      "sha256": "c9c2ee3ff8603d609608842956653bb07c2cdfb9c4f374b172feb222264c464f"
+    },
+    {
+      "file": "correspondence_dtp_rsd2.csv",
+      "sha256": "7852bed4a22d5197860a7dc027d2e88d78ab938cf13534dec6f865a0c8386372"
+    },
+    {
+      "file": "correspondence_snr_kld.csv",
+      "sha256": "0fd25971d1170b09967a041fb834fa8779c3193b25ad461d858097acf6828b45"
+    },
+    {
+      "file": "correspondence_el_caw.csv",
+      "sha256": "00e0de9eaaa2e130cbad27fb844e0c998cd304a762d2ac370dc300656eed40df"
+    }
+  ]
+}

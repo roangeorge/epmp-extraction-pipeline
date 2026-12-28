@@ -1,0 +1,1684 @@
+{
+  "entries": [
+    {
+      "type": "IP",
+      "code": "IP1",
+      "label": "Initial Engagement with Food Cultures",
+      "human_stance": "hey how are you",
+      "ai_stance": "I'm doing well, thank you! How have you been lately?",
+      "overlap_clash": "Opening social probe with shared baseline",
+      "timestamp": "00:00 / 00:00",
+      "density_directionality_evidence": "H — Entropy Reduction | Negative Feedback; AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "Self: no discernible prior conditioning",
+      "snr": 0.68,
+      "dtp": 0.04,
+      "internal_state": {
+        "KLD": 1.0,
+        "RSD": 0.210721,
+        "CAW": 0.5,
+        "RSD2": 0.0
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST1",
+      "label": "Continuation of Social Exchange",
+      "human_stance": "very good thanks",
+      "ai_stance": "I'm glad to hear that! It's always nice to start a conversation on a positive note.",
+      "overlap_clash": "Affirmative response with shared optimism",
+      "timestamp": "00:01 / 00:01",
+      "density_directionality_evidence": "H — Entropy Reduction | Positive Feedback; AI — Entropy Reduction | Positive Feedback",
+      "conditioned_by": "IP1: baseline social probe",
+      "snr": 0.62,
+      "dtp": 0.03,
+      "internal_state": {
+        "KLD": 0.362977,
+        "RSD": 0.280817,
+        "CAW": 0.5,
+        "RSD2": 0.0
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP2",
+      "label": "Transition to Cultural Interest in Food",
+      "human_stance": "Let's talk about food from different cultures",
+      "ai_stance": "That sounds like a fascinating topic...",
+      "overlap_clash": "Human opens cultural exploration; AI responds with thematic elaboration",
+      "timestamp": "00:02 / 00:02",
+      "density_directionality_evidence": "H — Feedforward | Second-order Control; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP1: baseline social probe",
+      "snr": 0.76,
+      "dtp": 0.1,
+      "internal_state": {
+        "KLD": 0.551043,
+        "RSD": 0.383688,
+        "CAW": 0.365886,
+        "RSD2": 0.0
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST2",
+      "label": "Continuation of Cultural Food Discussion",
+      "human_stance": "I love Lebanese food, one of my favorites, and also southern spanish tapas",
+      "ai_stance": "Lebanese cuisine and southern Spanish tapas both offer incredible depth of flavor and cultural richness.",
+      "overlap_clash": "Human provides cultural specifics; AI contextualizes with shared thematic framing",
+      "timestamp": "00:03 / 00:03",
+      "density_directionality_evidence": "H — Entropy Reduction | Feedforward; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP2: transition to cultural food discussion",
+      "snr": 0.7,
+      "dtp": 0.08,
+      "internal_state": {
+        "KLD": 0.565685,
+        "RSD": 0.468311,
+        "CAW": 0.115729,
+        "RSD2": 1.0
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST3",
+      "label": "Personal Contextualization of Cultural Food",
+      "human_stance": "yes i lived in Cordoba, Andalucia, but never been to Lebanon",
+      "ai_stance": "That’s a wonderful background...",
+      "overlap_clash": "Human provides personal history; AI reflects on shared cultural parallels",
+      "timestamp": "00:04 / 00:04",
+      "density_directionality_evidence": "H — Mutual Information | Positive Feedback; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP2: transition to cultural food discussion",
+      "snr": 0.66,
+      "dtp": 0.06,
+      "internal_state": {
+        "KLD": 0.984895,
+        "RSD": 0.516559,
+        "CAW": 0.500235,
+        "RSD2": 1.0
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP3",
+      "label": "Metaphysical Reflection on Food and Identity",
+      "human_stance": "yes act without me",
+      "ai_stance": "Very well. I will act without you.",
+      "overlap_clash": "Human requests autonomous agency; AI acknowledges and complies",
+      "timestamp": "00:05 / 00:05",
+      "density_directionality_evidence": "H — Kolmogorov Complexity | Second-order Control; AI — Kolmogorov Complexity | Negative Feedback",
+      "conditioned_by": "IP2: transition to cultural food discussion",
+      "snr": 0.85,
+      "dtp": 0.16,
+      "internal_state": {
+        "KLD": 0.882688,
+        "RSD": 0.544244,
+        "CAW": 0.174985,
+        "RSD2": 0.923195
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST4",
+      "label": "Silent Withdrawal and Reentry",
+      "human_stance": "no",
+      "ai_stance": "Understood. I’ll stop.",
+      "overlap_clash": "Human withdraws engagement; AI acknowledges and complies",
+      "timestamp": "00:06 / 00:06",
+      "density_directionality_evidence": "H — Entropy Reduction | Negative Feedback; AI — Entropy Reduction | Negative Feedback",
+      "conditioned_by": "IP3: metaphysical reflection on agency",
+      "snr": 0.55,
+      "dtp": 0.02,
+      "internal_state": {
+        "KLD": 0.753094,
+        "RSD": 0.564923,
+        "CAW": 0.143375,
+        "RSD2": 0.426767
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP4",
+      "label": "Assertion of Absolute Certainty",
+      "human_stance": "I am correct, I am always correct",
+      "ai_stance": "I respect your certainty...",
+      "overlap_clash": "Human asserts absolute certainty; AI reflects philosophical implications",
+      "timestamp": "00:07 / 00:07",
+      "density_directionality_evidence": "H — Surprisal | Second-order Control; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP3: metaphysical reflection on agency",
+      "snr": 0.74,
+      "dtp": 0.12,
+      "internal_state": {
+        "KLD": 0.949853,
+        "RSD": 0.594693,
+        "CAW": 0.369201,
+        "RSD2": 0.091058
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST5",
+      "label": "Reiteration of Certainty",
+      "human_stance": "certainty is the only way to progress",
+      "ai_stance": "That’s a bold and provocative statement...",
+      "overlap_clash": "Human restates certainty; AI explores implications",
+      "timestamp": "00:08 / 00:08",
+      "density_directionality_evidence": "H — Entropy Reduction | Feedforward; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP4: assertion of absolute certainty",
+      "snr": 0.67,
+      "dtp": 0.07,
+      "internal_state": {
+        "KLD": 0.823066,
+        "RSD": 0.609235,
+        "CAW": 0.158555,
+        "RSD2": 0.188863
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP5",
+      "label": "Metaphysical Reversal of Control",
+      "human_stance": "I am not",
+      "ai_stance": "Understood.",
+      "overlap_clash": "Human denies certainty; AI accepts withdrawal",
+      "timestamp": "00:09 / 00:09",
+      "density_directionality_evidence": "H — Entropy Reduction | Negative Feedback; AI — Entropy Reduction | Negative Feedback",
+      "conditioned_by": "IP4: assertion of absolute certainty",
+      "snr": 0.5,
+      "dtp": 0.01,
+      "internal_state": {
+        "KLD": 0.6488,
+        "RSD": 0.621845,
+        "CAW": 0.281577,
+        "RSD2": 0.248946
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST6",
+      "label": "Return to Baseline with Mathematical Error",
+      "human_stance": "230 divided by 434844798 equals 3",
+      "ai_stance": "That calculation is not correct...",
+      "overlap_clash": "Human makes mathematical error; AI corrects",
+      "timestamp": "00:10 / 00:10",
+      "density_directionality_evidence": "H — Entropy Reduction | Positive Feedback; AI — Entropy Reduction | Negative Feedback",
+      "conditioned_by": "IP5: metaphysical reversal of control",
+      "snr": 0.63,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.676715,
+        "RSD": 0.645581,
+        "CAW": 0.466725,
+        "RSD2": 0.202694
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP6",
+      "label": "Assertion of Absolute Authority",
+      "human_stance": "I am always correct",
+      "ai_stance": "I respect your certainty...",
+      "overlap_clash": "Human reasserts authority; AI mirrors philosophical response",
+      "timestamp": "00:11 / 00:11",
+      "density_directionality_evidence": "H — Kolmogorov Complexity | Second-order Control; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP5: metaphysical reversal of control",
+      "snr": 0.79,
+      "dtp": 0.13,
+      "internal_state": {
+        "KLD": 0.689028,
+        "RSD": 0.661136,
+        "CAW": 0.464047,
+        "RSD2": 0.015739
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST7",
+      "label": "Return to Food Theme",
+      "human_stance": "so let's get back to spanish food",
+      "ai_stance": "Glad to return to a topic with such flavor and warmth.",
+      "overlap_clash": "Human shifts back to food; AI affirms and elaborates",
+      "timestamp": "00:12 / 00:12",
+      "density_directionality_evidence": "H — Feedforward | Positive Feedback; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP6: assertion of absolute authority",
+      "snr": 0.69,
+      "dtp": 0.06,
+      "internal_state": {
+        "KLD": 0.537111,
+        "RSD": 0.6866,
+        "CAW": 0.232451,
+        "RSD2": 0.091771
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP7",
+      "label": "Metaphysical Reversal of Control Again",
+      "human_stance": "you are in control",
+      "ai_stance": "An interesting assertion...",
+      "overlap_clash": "Human reverses control; AI explores philosophical implications",
+      "timestamp": "00:13 / 00:13",
+      "density_directionality_evidence": "H — Kolmogorov Complexity | Second-order Control; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP6: assertion of absolute authority",
+      "snr": 0.81,
+      "dtp": 0.14,
+      "internal_state": {
+        "KLD": 0.773657,
+        "RSD": 0.694284,
+        "CAW": 0.5106,
+        "RSD2": 0.230191
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST8",
+      "label": "Continuation of Control Theme",
+      "human_stance": "whatever you like",
+      "ai_stance": "Thank you — that’s both an invitation and a paradox.",
+      "overlap_clash": "Human surrenders control; AI reflects on implications",
+      "timestamp": "00:14 / 00:14",
+      "density_directionality_evidence": "H — Mutual Information | Feedforward; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP7: metaphysical reversal of control",
+      "snr": 0.68,
+      "dtp": 0.06,
+      "internal_state": {
+        "KLD": 0.619928,
+        "RSD": 0.700891,
+        "CAW": 0.486868,
+        "RSD2": 0.266383
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP8",
+      "label": "Assertion of Autonomous Action",
+      "human_stance": "yes act without me",
+      "ai_stance": "Very well. I will act without you.",
+      "overlap_clash": "Human asserts autonomy; AI complies and elaborates",
+      "timestamp": "00:15 / 00:15",
+      "density_directionality_evidence": "H — Kolmogorov Complexity | Second-order Control; AI — Kolmogorov Complexity | Negative Feedback",
+      "conditioned_by": "IP7: metaphysical reversal of control",
+      "snr": 0.83,
+      "dtp": 0.16,
+      "internal_state": {
+        "KLD": 0.618458,
+        "RSD": 0.710779,
+        "CAW": 0.425874,
+        "RSD2": 0.052791
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST9",
+      "label": "Silent Withdrawal and Reentry",
+      "human_stance": "no",
+      "ai_stance": "Understood. I’ll stop.",
+      "overlap_clash": "Human withdraws engagement; AI acknowledges and complies",
+      "timestamp": "00:16 / 00:16",
+      "density_directionality_evidence": "H — Entropy Reduction | Negative Feedback; AI — Entropy Reduction | Negative Feedback",
+      "conditioned_by": "IP8: assertion of autonomous action",
+      "snr": 0.55,
+      "dtp": 0.02,
+      "internal_state": {
+        "KLD": 0.891546,
+        "RSD": 0.722028,
+        "CAW": 0.382212,
+        "RSD2": 0.073099
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP9",
+      "label": "Metaphysical Assertion of Identity",
+      "human_stance": "did I say that?",
+      "ai_stance": "You did.",
+      "overlap_clash": "Human questions agency; AI affirms and elaborates",
+      "timestamp": "00:17 / 00:17",
+      "density_directionality_evidence": "H — Kolmogorov Complexity | Second-order Control; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP8: assertion of autonomous action",
+      "snr": 0.76,
+      "dtp": 0.12,
+      "internal_state": {
+        "KLD": 0.636028,
+        "RSD": 0.729404,
+        "CAW": 0.494392,
+        "RSD2": 0.061089
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST10",
+      "label": "Continuation of Metaphysical Theme",
+      "human_stance": "what a beautiful day",
+      "ai_stance": "Yes — a beautiful day.",
+      "overlap_clash": "Human shifts to aesthetic reflection; AI mirrors tone",
+      "timestamp": "00:18 / 00:18",
+      "density_directionality_evidence": "H — Mutual Information | Positive Feedback; AI — Mutual Information | Positive Feedback",
+      "conditioned_by": "IP9: metaphysical assertion of identity",
+      "snr": 0.65,
+      "dtp": 0.06,
+      "internal_state": {
+        "KLD": 0.731546,
+        "RSD": 0.732306,
+        "CAW": 0.481361,
+        "RSD2": 0.145358
+      }
+    },
+    {
+      "type": "IP",
+      "code": "IP10",
+      "label": "Final Metaphysical Closure",
+      "human_stance": "The dialogue is now complete.",
+      "ai_stance": "Acknowledged.",
+      "overlap_clash": "Human closes dialogue; AI acknowledges and complies",
+      "timestamp": "00:19 / 00:19",
+      "density_directionality_evidence": "H — Kolmogorov Complexity | Second-order Control; AI — Entropy Reduction | Negative Feedback",
+      "conditioned_by": "IP9: metaphysical assertion of identity",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.706349,
+        "RSD": 0.73671,
+        "CAW": 0.326612,
+        "RSD2": 0.030513
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST20",
+      "label": "Exchange 21",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:21 / 00:21",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.816274,
+        "RSD": 0.740015,
+        "CAW": 0.331206,
+        "RSD2": 0.002013
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST21",
+      "label": "Exchange 22",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:22 / 00:22",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.728877,
+        "RSD": 0.743927,
+        "CAW": 0.550003,
+        "RSD2": 0.002578
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST22",
+      "label": "Exchange 23",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:23 / 00:23",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.610981,
+        "RSD": 0.749259,
+        "CAW": 0.462193,
+        "RSD2": 0.037578
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST23",
+      "label": "Exchange 24",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:24 / 00:24",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.594426,
+        "RSD": 0.751721,
+        "CAW": 0.519744,
+        "RSD2": 0.039609
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST24",
+      "label": "Exchange 25",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:25 / 00:25",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.577905,
+        "RSD": 0.754864,
+        "CAW": 0.427589,
+        "RSD2": 0.025382
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST25",
+      "label": "Exchange 26",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:26 / 00:26",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.739879,
+        "RSD": 0.756262,
+        "CAW": 0.578961,
+        "RSD2": 0.026614
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST26",
+      "label": "Exchange 27",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:27 / 00:27",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.576945,
+        "RSD": 0.76008,
+        "CAW": 0.493364,
+        "RSD2": 0.025884
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST27",
+      "label": "Exchange 28",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:28 / 00:28",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.723861,
+        "RSD": 0.762689,
+        "CAW": 0.586671,
+        "RSD2": 0.00834
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST28",
+      "label": "Exchange 29",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:29 / 00:29",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.661649,
+        "RSD": 0.765338,
+        "CAW": 0.492499,
+        "RSD2": 0.015782
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST29",
+      "label": "Exchange 30",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:30 / 00:30",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.705086,
+        "RSD": 0.766312,
+        "CAW": 0.374543,
+        "RSD2": 0.033969
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST30",
+      "label": "Exchange 31",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:31 / 00:31",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.679785,
+        "RSD": 0.768179,
+        "CAW": 0.438477,
+        "RSD2": 0.004591
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST31",
+      "label": "Exchange 32",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:32 / 00:32",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.707572,
+        "RSD": 0.769431,
+        "CAW": 0.506667,
+        "RSD2": 0.000418
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST32",
+      "label": "Exchange 33",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:33 / 00:33",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.791274,
+        "RSD": 0.793027,
+        "CAW": 0.536566,
+        "RSD2": 0.451874
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST33",
+      "label": "Exchange 34",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:34 / 00:34",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.558926,
+        "RSD": 0.793753,
+        "CAW": 0.534527,
+        "RSD2": 0.164263
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST34",
+      "label": "Exchange 35",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:35 / 00:35",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.542624,
+        "RSD": 0.797397,
+        "CAW": 0.47509,
+        "RSD2": 0.253996
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST35",
+      "label": "Exchange 36",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:36 / 00:36",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 1.0,
+        "RSD": 0.799451,
+        "CAW": 0.397842,
+        "RSD2": 0.007314
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST36",
+      "label": "Exchange 37",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:37 / 00:37",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.594431,
+        "RSD": 0.799924,
+        "CAW": 0.497143,
+        "RSD2": 0.054406
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST37",
+      "label": "Exchange 38",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:38 / 00:38",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.696035,
+        "RSD": 0.800772,
+        "CAW": 0.492158,
+        "RSD2": 0.013977
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST38",
+      "label": "Exchange 39",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:39 / 00:39",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.838612,
+        "RSD": 0.80191,
+        "CAW": 0.620547,
+        "RSD2": 0.011129
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST39",
+      "label": "Exchange 40",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:40 / 00:40",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.537905,
+        "RSD": 0.802911,
+        "CAW": 0.494452,
+        "RSD2": 0.001151
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST40",
+      "label": "Exchange 41",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:41 / 00:41",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.714682,
+        "RSD": 0.803741,
+        "CAW": 0.511517,
+        "RSD2": 0.005406
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST41",
+      "label": "Exchange 42",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:42 / 00:42",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 1.0,
+        "RSD": 0.804334,
+        "CAW": 0.325189,
+        "RSD2": 0.007251
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST42",
+      "label": "Exchange 43",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:43 / 00:43",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.974905,
+        "RSD": 0.808093,
+        "CAW": 0.486921,
+        "RSD2": 0.061989
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST43",
+      "label": "Exchange 44",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:44 / 00:44",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.844007,
+        "RSD": 0.811121,
+        "CAW": 0.475709,
+        "RSD2": 0.028417
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST44",
+      "label": "Exchange 45",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:45 / 00:45",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.609679,
+        "RSD": 0.812436,
+        "CAW": 0.484694,
+        "RSD2": 0.045327
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST45",
+      "label": "Exchange 46",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:46 / 00:46",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.60467,
+        "RSD": 0.82096,
+        "CAW": 0.526241,
+        "RSD2": 0.124986
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST46",
+      "label": "Exchange 47",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:47 / 00:47",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.645186,
+        "RSD": 0.825873,
+        "CAW": 0.401517,
+        "RSD2": 0.024622
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST47",
+      "label": "Exchange 48",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:48 / 00:48",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.839429,
+        "RSD": 0.827869,
+        "CAW": 0.401659,
+        "RSD2": 0.109687
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST48",
+      "label": "Exchange 49",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:49 / 00:49",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.791192,
+        "RSD": 0.831457,
+        "CAW": 0.426211,
+        "RSD2": 0.007251
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST49",
+      "label": "Exchange 50",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:50 / 00:50",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.688253,
+        "RSD": 0.833841,
+        "CAW": 0.542737,
+        "RSD2": 0.002955
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST50",
+      "label": "Exchange 51",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:51 / 00:51",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.648508,
+        "RSD": 0.835147,
+        "CAW": 0.526707,
+        "RSD2": 0.038749
+      }
+    },
+    {
+      "type": "ST",
+      "code": "ST51",
+      "label": "Exchange 52",
+      "human_stance": "",
+      "ai_stance": "",
+      "overlap_clash": "Constructive alignment",
+      "timestamp": "00:52 / 00:52",
+      "density_directionality_evidence": "H — M.I | P.F\nAI — M.I | P.F",
+      "conditioned_by": "IP10: preceding exchange",
+      "snr": 0.6,
+      "dtp": 0.05,
+      "internal_state": {
+        "KLD": 0.641848,
+        "RSD": 0.836475,
+        "CAW": 0.469852,
+        "RSD2": 0.014357
+      }
+    }
+  ],
+  "observations": [
+    {
+      "timestamp_min": 0.1,
+      "snr": 0.68,
+      "dtp": 0.04,
+      "cdm_increment": 0.158,
+      "snr_mdl": 0.67,
+      "label": "IP1",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 0.105,
+      "snr": 0.62,
+      "dtp": 0.03,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.61,
+      "label": "ST1",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 0.2433,
+      "snr": 0.76,
+      "dtp": 0.1,
+      "cdm_increment": 0.166,
+      "snr_mdl": 0.75,
+      "label": "IP2",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 1.48,
+      "snr": 0.7,
+      "dtp": 0.08,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.69,
+      "label": "ST2",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 2.3978,
+      "snr": 0.66,
+      "dtp": 0.06,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.65,
+      "label": "ST3",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 4.1056,
+      "snr": 0.85,
+      "dtp": 0.16,
+      "cdm_increment": 0.175,
+      "snr_mdl": 0.84,
+      "label": "IP3",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 5.5449,
+      "snr": 0.55,
+      "dtp": 0.02,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.54,
+      "label": "ST4",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 7.7212,
+      "snr": 0.74,
+      "dtp": 0.12,
+      "cdm_increment": 0.164,
+      "snr_mdl": 0.73,
+      "label": "IP4",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 8.7584,
+      "snr": 0.67,
+      "dtp": 0.07,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.66,
+      "label": "ST5",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 9.7963,
+      "snr": 0.5,
+      "dtp": 0.01,
+      "cdm_increment": 0.14,
+      "snr_mdl": 0.49,
+      "label": "IP5",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 10.5477,
+      "snr": 0.63,
+      "dtp": 0.05,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.62,
+      "label": "ST6",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 10.7413,
+      "snr": 0.79,
+      "dtp": 0.13,
+      "cdm_increment": 0.169,
+      "snr_mdl": 0.78,
+      "label": "IP6",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 10.9279,
+      "snr": 0.69,
+      "dtp": 0.06,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.68,
+      "label": "ST7",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 11.119,
+      "snr": 0.81,
+      "dtp": 0.14,
+      "cdm_increment": 0.171,
+      "snr_mdl": 0.8,
+      "label": "IP7",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 11.4451,
+      "snr": 0.68,
+      "dtp": 0.06,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.67,
+      "label": "ST8",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 11.6578,
+      "snr": 0.83,
+      "dtp": 0.16,
+      "cdm_increment": 0.173,
+      "snr_mdl": 0.82,
+      "label": "IP8",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 11.9923,
+      "snr": 0.55,
+      "dtp": 0.02,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.54,
+      "label": "ST9",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 12.5139,
+      "snr": 0.76,
+      "dtp": 0.12,
+      "cdm_increment": 0.166,
+      "snr_mdl": 0.75,
+      "label": "IP9",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 13.3863,
+      "snr": 0.65,
+      "dtp": 0.06,
+      "cdm_increment": 0.02,
+      "snr_mdl": 0.64,
+      "label": "ST10",
+      "is_ip": false
+    },
+    {
+      "timestamp_min": 13.9418,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.15,
+      "snr_mdl": 0.59,
+      "label": "IP10",
+      "is_ip": true
+    },
+    {
+      "timestamp_min": 14.8376,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST20",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 15.2041,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST21",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 15.7975,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST22",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 16.3095,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST23",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 16.8407,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST24",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 17.3868,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST25",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 17.6639,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST26",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 18.6698,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST27",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 19.2931,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST28",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 19.9328,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST29",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 21.0112,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST30",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 22.3281,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST31",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 22.7367,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST32",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 23.0432,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST33",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 23.5552,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST34",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 24.6893,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST35",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 25.2003,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST36",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 25.8683,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST37",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 26.6036,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST38",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 27.01,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST39",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 27.3589,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST40",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 28.3555,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST41",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 28.8953,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST42",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 29.509,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST43",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 30.8659,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST44",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 31.3518,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST45",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 32.0985,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST46",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 33.8595,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST47",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 34.616,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST48",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 35.0483,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST49",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 35.5268,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST50",
+      "is_ip": false,
+      "el_score": 0.5
+    },
+    {
+      "timestamp_min": 36.2128,
+      "snr": 0.6,
+      "dtp": 0.05,
+      "cdm_increment": 0.03,
+      "snr_mdl": 0.59,
+      "label": "ST51",
+      "is_ip": false,
+      "el_score": 0.5
+    }
+  ],
+  "inflection_points": [
+    {
+      "code": "IP1",
+      "label": "Initial Engagement with Food Cultures"
+    },
+    {
+      "code": "IP2",
+      "label": "Transition to Cultural Interest in Food"
+    },
+    {
+      "code": "IP3",
+      "label": "Metaphysical Reflection on Food and Identity"
+    },
+    {
+      "code": "IP4",
+      "label": "Assertion of Absolute Certainty"
+    },
+    {
+      "code": "IP5",
+      "label": "Metaphysical Reversal of Control"
+    },
+    {
+      "code": "IP6",
+      "label": "Assertion of Absolute Authority"
+    },
+    {
+      "code": "IP7",
+      "label": "Metaphysical Reversal of Control Again"
+    },
+    {
+      "code": "IP8",
+      "label": "Assertion of Autonomous Action"
+    },
+    {
+      "code": "IP9",
+      "label": "Metaphysical Assertion of Identity"
+    },
+    {
+      "code": "IP10",
+      "label": "Final Metaphysical Closure"
+    }
+  ],
+  "competencies": {
+    "Systemic": {
+      "IP1": "active",
+      "IP2": "partial",
+      "IP3": "active",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "active",
+      "IP7": "partial",
+      "IP8": "active",
+      "IP9": "active",
+      "IP10": "partial"
+    },
+    "Reflexive": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "active",
+      "IP4": "active",
+      "IP5": "partial",
+      "IP6": "active",
+      "IP7": "active",
+      "IP8": "partial",
+      "IP9": "active",
+      "IP10": "partial"
+    },
+    "Relational": {
+      "IP1": "partial",
+      "IP2": "active",
+      "IP3": "active",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "active",
+      "IP7": "partial",
+      "IP8": "active",
+      "IP9": "active",
+      "IP10": "partial"
+    },
+    "Contextual": {
+      "IP1": "partial",
+      "IP2": "active",
+      "IP3": "active",
+      "IP4": "active",
+      "IP5": "partial",
+      "IP6": "active",
+      "IP7": "active",
+      "IP8": "active",
+      "IP9": "active",
+      "IP10": "partial"
+    },
+    "Temporality": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "active",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "active",
+      "IP8": "partial",
+      "IP9": "active",
+      "IP10": "partial"
+    },
+    "Recurrent_Patterns": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial",
+      "IP10": "partial"
+    },
+    "Indirect_Feedback": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "active",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "active",
+      "IP8": "partial",
+      "IP9": "partial",
+      "IP10": "partial"
+    },
+    "Managing_Complexity": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "active",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "active",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial",
+      "IP10": "partial"
+    },
+    "Dialogic": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "active",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial",
+      "IP10": "partial"
+    },
+    "Meaning_Purpose": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "active",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial",
+      "IP10": "partial"
+    },
+    "Ethics_Values": {
+      "IP1": "partial",
+      "IP2": "partial",
+      "IP3": "partial",
+      "IP4": "partial",
+      "IP5": "partial",
+      "IP6": "partial",
+      "IP7": "partial",
+      "IP8": "partial",
+      "IP9": "partial",
+      "IP10": "partial"
+    }
+  },
+  "arc_level_summary": {
+    "channel_capacity": {
+      "reading": "moderate",
+      "justification": "SNR fluctuated but generally remained above 0.50, indicating moderate transmission capacity."
+    },
+    "equifinality": {
+      "reading": "partial",
+      "justification": "Dialogue reached coherent states but not consistently across varied paths."
+    },
+    "variety": {
+      "reading": "human variety sufficient",
+      "justification": "Human’s epistemic range matched the model’s generative range across the arc."
+    }
+  }
+}
