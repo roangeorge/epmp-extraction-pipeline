@@ -344,25 +344,18 @@ def render(json_path, output_path):
     if not obs:
         print("No observations."); return
 
-    # Compute CDM accumulation with SNR-gated decay.
-    # Spec (prompt line 67):
-    #   SNR >= 0.50: CDM(t) = CDM(t-1) + increment(t) × (1 − CDM(t-1))
-    #   SNR <  0.50: CDM(t) = CDM(t-1) − 3 × increment(t) × CDM(t-1)
-    #   SNR <  0.30: floor — drop is at least 0.15 regardless of increment size.
-    SNR_DECAY_THRESHOLD  = 0.50
-    SNR_FLOOR_THRESHOLD  = 0.30
-    CDM_FLOOR_DROP       = 0.15
+    # Compute CDM accumulation with SNR-gated stall.
+    # At low-SNR exchanges CDM holds at its current value — contextual constraint
+    # already established is preserved even when an exchange contributes nothing new.
+    # CDM only accumulates when SNR >= 0.50 (at or above the structural coherence threshold).
+    SNR_STALL_THRESHOLD = 0.50
     cdm_acc, cdm = [], 0.0
     for o in obs:
         increment = o.get("cdm_increment", 0.0)
         snr_val   = o.get("snr", 0.5)
-        if snr_val >= SNR_DECAY_THRESHOLD:
+        if snr_val >= SNR_STALL_THRESHOLD:
             cdm = min(cdm + increment * (1.0 - cdm), 1.0)
-        else:
-            drop = 3.0 * increment * cdm
-            if snr_val < SNR_FLOOR_THRESHOLD:
-                drop = max(drop, CDM_FLOOR_DROP)
-            cdm = max(cdm - drop, 0.0)
+        # else: CDM stalls — cdm unchanged
         cdm_acc.append(round(cdm, 4))
 
     times   = [0.0] + [o["timestamp_min"] for o in obs]

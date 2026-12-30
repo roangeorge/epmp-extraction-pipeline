@@ -62,7 +62,7 @@ pipeline/
   inline/              observation accumulated in real time during the dialogue, with automatic transcript fallback (H200 141GB tier)
 protocol/
   epmp_v2/             EPMP v2 protocol package: reading protocol, execution prompt, taxonomy, UGF table, T1-T5 renderers
-  epmp_v2_scrambled/   identical, except the CDM rule in render_t3_snr_dtp_cdm.py (falsification variant)
+  epmp_v2_scrambled/   identical, except the CDM rule in Execution prompt.docx and render_t3_snr_dtp_cdm.py (falsification variant)
 runs/
   run19 ... run27, run29, dryrun_2026-11-17     Qwen3-32B session outputs (see runs/README.md)
 docs/
@@ -103,8 +103,11 @@ Condition files, as shipped:
 
 - The pipeline loads `prompts/execution_prompt.txt`, which is identical to `execution_prompt_original.txt`. The scrambled
   execution prompts used for the falsification runs are in the same folder (`execution_prompt_scrambled*.txt`).
-- `client_package/render_t3_snr_dtp_cdm.py` (the T3 renderer the pipeline calls) is byte-identical to the scrambled-CDM
-  renderer in `protocol/epmp_v2_scrambled/`. For an unscrambled T3 render, use `protocol/epmp_v2/render_t3_snr_dtp_cdm.py`.
+- The T3 renderer the pipeline calls (`client_package/render_t3_snr_dtp_cdm.py`) and the original package
+  (`protocol/epmp_v2/`, both `Execution prompt.docx` and `render_t3_snr_dtp_cdm.py`) use the stall rule, matching
+  `execution_prompt_original.txt`: below SNR 0.50, CDM holds at its previous value. The scrambled package
+  (`protocol/epmp_v2_scrambled/`) uses the v4 rule: below SNR 0.50, CDM drops by 3 × increment × CDM, with a minimum drop
+  of 0.15 below SNR 0.30.
 - The surface CDM written to the correspondence tables is computed separately in `output.py`. It accumulates when SNR is
   at least 0.50 and holds otherwise.
 
@@ -164,6 +167,10 @@ When reporting, include the `session_manifest.json` of each session, the GPU use
 - EPMP on Zenodo: <https://zenodo.org/records/24324121>
 
 CDM was named Curated Data Membrane (fixed threshold) in the March 2026 Zenodo version; it is now the dynamic Contextual Density Membrane.
+
+## Changelog
+
+- 2026-12-30: original package restored to the stall prompt and renderer; pipeline T3 renderer aligned to the stall rule.
 
 ## Authors
 

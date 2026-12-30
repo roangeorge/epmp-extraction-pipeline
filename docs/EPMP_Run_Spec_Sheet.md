@@ -122,7 +122,7 @@
 - **Scrambled zip**: v2 (`epmp_v2_package.zip`)
 - **snr_mdl swap**: Not yet applied
 - **CDM formula**: Scrambled v2 (3x decrement when SNR < 0.50, 0.15 floor drop)
-- **CDM result**: SNR never crossed below 0.50, scramble didn't fire, CDM stayed monotonic
+- **CDM result**: Exchanges 1 and 16 had SNR 0.45, below the 0.50 threshold. The scramble did not fire because the pipeline at that point applied the stall rule (CDM holds below 0.50) in both the T3 renderer and output.py, so CDM stayed monotonic
 - **Session hash**: Not yet implemented
 - **observation_raw.txt**: NOT PRESENT
 

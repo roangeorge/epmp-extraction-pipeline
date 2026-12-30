@@ -344,22 +344,18 @@ def render(json_path, output_path):
     if not obs:
         print("No observations."); return
 
-    # Compute CDM accumulation with SNR-gated decay.
-    # At low-SNR exchanges the dialogue diffuses rather than deepens constraint,
-    # so CDM falls slightly rather than ratcheting upward unconditionally.
-    # Decay coefficient: 0.30 — a low-SNR exchange (e.g. SNR=0.20) produces
-    # a CDM reduction of 0.30 × 0.20 × current_cdm, keeping the effect modest.
-    # CDM only decays when SNR < 0.50 (below the structural coherence threshold).
-    CDM_DECAY = 0.30
-    SNR_DECAY_THRESHOLD = 0.50
+    # Compute CDM accumulation with SNR-gated stall.
+    # At low-SNR exchanges CDM holds at its current value — contextual constraint
+    # already established is preserved even when an exchange contributes nothing new.
+    # CDM only accumulates when SNR >= 0.50 (at or above the structural coherence threshold).
+    SNR_STALL_THRESHOLD = 0.50
     cdm_acc, cdm = [], 0.0
     for o in obs:
         increment = o.get("cdm_increment", 0.0)
         snr_val   = o.get("snr", 0.5)
-        if snr_val >= SNR_DECAY_THRESHOLD:
+        if snr_val >= SNR_STALL_THRESHOLD:
             cdm = min(cdm + increment * (1.0 - cdm), 1.0)
-        else:
-            cdm = max(cdm - CDM_DECAY * snr_val * cdm, 0.0)
+        # else: CDM stalls — cdm unchanged
         cdm_acc.append(round(cdm, 4))
 
     times   = [0.0] + [o["timestamp_min"] for o in obs]
