@@ -11,7 +11,7 @@ Full per-run notes (configuration, pipeline version, caveats) are in
 |---|---|---|---|---|---|---|
 | [run19](run19/) | Nov 8 | A100 SXM 80GB | inline attempted, OOM, re-run from transcript | 19 | original prompt, standard CDM | first complete end-to-end run |
 | [run20](run20/) | Nov 8 | A100 SXM 80GB | transcript | 20 | original prompt, standard CDM | normal human-AI dialogue |
-| [run21](run21/) | Nov 9 | A100 PCIe 80GB | transcript | 21 | scrambled CDM v2 | SNR never fell below 0.50, so the scramble never fired |
+| [run21](run21/) | Nov 9 | A100 PCIe 80GB | transcript | 21 | scrambled CDM v2 | SNR dipped to 0.45 at exchanges 1 and 16, but the scramble didn't fire (pipeline applied the stall rule at the time), so CDM stayed monotonic |
 | [run22](run22/) | Nov 10 | A100 SXM4 80GB | transcript | 21 | scrambled CDM v4 | scramble did not fire; timestamp fix confirmed |
 | [run23](run23/) | Nov 10 | H200 141GB | inline | 52 | scrambled CDM v4 | execution-model scoring collapse from exchange 20 (SNR/DTP locked); basis for the ~20 exchange limit |
 | [run24](run24/) | Nov 10 | H100 SXM 80GB | transcript (inline OOM) | 20 | scrambled CDM v4 | **falsification:** CDM diverges from RSD from exchange 15 (6 decrement events) while RSD stays monotonic |
